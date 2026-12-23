@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="black">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi-Town Roleplay | Weapon Stats</title>
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="config-banner" class="config-banner" hidden role="alert"></div>
+
+<div class="shell">
+
+  <aside class="rail" id="rail">
+    <div class="brand">
+      <div class="brand-mark" id="brand-mark" aria-hidden="true">CT</div>
+      <div class="brand-text">
+        <div class="brand-name" id="brand-name">Chi-Town Roleplay</div>
+        <div class="brand-sub" id="brand-sub">Weapon Stats</div>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+
+    <div class="rail-foot">
+      <a class="btn btn-ghost" id="discord-btn" href="#" target="_blank" rel="noopener" hidden>Discord</a>
+      <button class="btn btn-ghost" id="theme-btn" type="button">Theme: Black</button>
+      <div class="info" id="info">
+        <button class="btn btn-ghost" id="info-btn" type="button" aria-expanded="false" aria-controls="info-pop">Info</button>
+        <div class="info-pop" id="info-pop" role="dialog" aria-label="Credits" hidden>
+          <div class="info-title">Credits</div>
+          <div id="credits"></div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <header class="hero">
+      <div class="hero-kicker" id="hero-kicker">CT:RP</div>
+      <h1 class="hero-title" id="hero-title">Weapon Stats</h1>
+      <p class="hero-tag" id="hero-tag"></p>
+    </header>
+
+    <div id="views"></div>
+
+    <footer class="foot" id="foot"></footer>
+  </main>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox-backdrop" data-close></div>
+  <figure class="lightbox-card">
+    <button class="icon-btn" type="button" data-close aria-label="Close">&times;</button>
+    <img id="lightbox-img" alt="">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+</div>
+
+<!-- Drug modal -->
+<div class="drug-overlay" id="drug-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="drug-name">
+  <div class="drug-modal">
+    <button class="icon-btn" type="button" id="drug-close" aria-label="Close">&times;</button>
+    <div class="drug-modal-img" id="drug-modal-img"></div>
+    <div class="drug-modal-body">
+      <h2 id="drug-name"></h2>
+      <div id="drug-pills"></div>
+      <p id="drug-desc"></p>
+      <div id="drug-price" class="drug-price"></div>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
